@@ -1,0 +1,12 @@
+# Dependências
+node_modules/
+
+# Build do Vite
+dist/
+dist-ssr/
+
+# Variáveis de ambiente (protege suas chaves de API)
+.env
+.env.*
+!.env.example
+*.local
