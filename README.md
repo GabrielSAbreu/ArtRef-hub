@@ -3,6 +3,7 @@ Facilitador para geração de ideias e busca inicial de referencias para estudan
 
 ## Estrutura da aplicação
 
+```text
 artref-hub/
 ├── public/
 ├── src/
@@ -28,3 +29,4 @@ artref-hub/
 ├── .env.example
 ├── README.md
 └── package.json
+```
