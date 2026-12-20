@@ -1,0 +1,57 @@
+{
+  "categorias": {
+    "especie": [
+      { "rotulo": "corvo", "termoBusca": "corvo" },
+      { "rotulo": "raposa-do-deserto", "termoBusca": "raposa do deserto" },
+      { "rotulo": "polvo", "termoBusca": "polvo" },
+      { "rotulo": "mariposa", "termoBusca": "mariposa" },
+      { "rotulo": "tartaruga", "termoBusca": "tartaruga" },
+      { "rotulo": "lobo", "termoBusca": "lobo" }
+    ],
+    "profissao": [
+      { "rotulo": "cartógrafa", "termoBusca": "cartografa" },
+      { "rotulo": "astrônomo", "termoBusca": "astronomo" },
+      { "rotulo": "ferreira", "termoBusca": "ferreira" },
+      { "rotulo": "botânico", "termoBusca": "botanico" },
+      { "rotulo": "mensageira", "termoBusca": "mensageira" },
+      { "rotulo": "restaurador", "termoBusca": "restaurador" }
+    ],
+    "objeto": [
+      { "rotulo": "guarda-chuva", "termoBusca": "guarda chuva" },
+      { "rotulo": "bússola", "termoBusca": "bussola" },
+      { "rotulo": "rádio antigo", "termoBusca": "radio antigo" },
+      { "rotulo": "vaso rachado", "termoBusca": "vaso rachado" },
+      { "rotulo": "lanterna", "termoBusca": "lanterna" },
+      { "rotulo": "máquina de costura", "termoBusca": "maquina de costura" }
+    ],
+    "acao": [
+      { "rotulo": "mapeando constelações", "termoBusca": "mapeando constelacoes" },
+      { "rotulo": "consertando uma máquina", "termoBusca": "consertando maquina" },
+      { "rotulo": "cultivando uma planta", "termoBusca": "cultivando planta" },
+      { "rotulo": "procurando um caminho", "termoBusca": "procurando caminho" },
+      { "rotulo": "preparando uma poção", "termoBusca": "preparando pocao" },
+      { "rotulo": "observando a chuva", "termoBusca": "observando chuva" }
+    ],
+    "emocao": [
+      { "rotulo": "nostalgia", "termoBusca": "nostalgia" },
+      { "rotulo": "curiosidade", "termoBusca": "curiosidade" },
+      { "rotulo": "euforia", "termoBusca": "euforia" },
+      { "rotulo": "melancolia", "termoBusca": "melancolia" },
+      { "rotulo": "serenidade", "termoBusca": "serenidade" },
+      { "rotulo": "apreensão", "termoBusca": "apreensao" }
+    ],
+    "cenario": [
+      { "rotulo": "uma estação submersa", "termoBusca": "estacao submersa" },
+      { "rotulo": "um mercado flutuante", "termoBusca": "mercado flutuante" },
+      { "rotulo": "uma floresta de vidro", "termoBusca": "floresta de vidro" },
+      { "rotulo": "uma cidade suspensa", "termoBusca": "cidade suspensa" },
+      { "rotulo": "um observatório abandonado", "termoBusca": "observatorio abandonado" },
+      { "rotulo": "um deserto elétrico", "termoBusca": "deserto eletrico" }
+    ]
+  },
+  "complexidade": {
+    "simples": { "rotulo": "Simples", "quantidadeCategorias": 2 },
+    "medio": { "rotulo": "Médio", "quantidadeCategorias": 4 },
+    "complexo": { "rotulo": "Complexo", "quantidadeCategorias": 6 }
+  }
+}
