@@ -105,6 +105,8 @@ A navegação principal aparece nesta ordem:
 2. Explorar referências
 3. Exportar
 
+![Estrutura do projeto](./public/estruturaProjeto.jpeg)
+
 ## Gerador de ideias
 
 O usuário pode escolher:

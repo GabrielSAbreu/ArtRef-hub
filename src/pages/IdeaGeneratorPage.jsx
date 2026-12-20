@@ -14,7 +14,7 @@ function sortear(lista) {
 function gerarBriefing(complexidade, selecionadas, foco = 'personagem') {
   const categoriasPorFoco = {
     personagem: ['especie', 'profissao', 'acao', 'emocao'],
-    prop: ['objeto', 'acao', 'emocao'],
+    prop: ['objeto', 'emocao'],
     cenario: ['cenario', 'emocao'],
   }
   const categorias = categoriasPorFoco[foco]
