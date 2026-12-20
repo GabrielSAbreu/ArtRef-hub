@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ref-corvo",
+    "titulo": "Corvo em silhueta dramática",
+    "imagem": "https://unsplash.com/pt-br/fotografias/corvo-preto-com-fundo-branco-9J3YRpgGq3Q",
+    "autor": "ArtRef Studio",
+    "disciplina": "anatomia",
+    "categoria": "anatomia",
+    "tags": ["corvo", "ave", "silhueta", "animais", "contraste"],
+    "dicaEstudo": "Simplifique o corpo em círculos e observe o bico, asas e apoio das patas."
+  },
+  {
+    "id": "ref-raposa-deserto",
+    "titulo": "Raposa do deserto nas dunas",
+    "imagem": "https://images.unsplash.com/photo-1516939884455-1445c8652f83?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "anatomia",
+    "categoria": "anatomia",
+    "tags": ["raposa do deserto", "raposa", "deserto", "dunas", "fox", "desert fox"],
+    "dicaEstudo": "Construa a silhueta pelas orelhas e pela linha da coluna antes dos detalhes de pelagem."
+  },
+  {
+    "id": "ref-polvo",
+    "titulo": "Polvo estudado em formas fluidas",
+    "imagem": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "anatomia",
+    "categoria": "anatomia",
+    "tags": ["polvo", "octopus", "mundo marinho", "tentáculos", "formas orgânicas"],
+    "dicaEstudo": "Curve os tentáculos com uma única linha de direção e observe como o peso muda em cada ponto de apoio."
+  },
+  {
+    "id": "ref-mariposa",
+    "titulo": "Mariposa e padrões simétricos",
+    "imagem": "https://images.unsplash.com/photo-1516939884455-1445c8652f83?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "2d",
+    "categoria": "2d",
+    "tags": ["mariposa", "moth", "asas", "padrão", "simetria"],
+    "dicaEstudo": "Divida a composição pelo eixo do corpo e compare manchas, bordas e textura das asas."
+  },
+  {
+    "id": "ref-tartaruga",
+    "titulo": "Tartaruga em estrutura orgânica",
+    "imagem": "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "anatomia",
+    "categoria": "anatomia",
+    "tags": ["tartaruga", "turtle", "casco", "animal", "silhueta"],
+    "dicaEstudo": "Simplifique o casco como uma esfera achatada e coloque cabeça e patas dentro da mesma linha de ação."
+  },
+  {
+    "id": "ref-lobo",
+    "titulo": "Lobo em postura de observação",
+    "imagem": "https://images.unsplash.com/photo-1564466809058-bf4114d3e0ef?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "anatomia",
+    "categoria": "anatomia",
+    "tags": ["lobo", "wolf", "canino", "pelagem", "animal"],
+    "dicaEstudo": "Defina o eixo da coluna e o posicionamento das patas antes de desenhar o contorno da pelagem."
+  },
+  {
+    "id": "ref-cartografa",
+    "titulo": "Cartógrafa trabalhando com mapas",
+    "imagem": "https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "iluminacao",
+    "categoria": "iluminacao",
+    "tags": ["cartografa", "mapa", "cartography", "exploracao", "mesa de trabalho"],
+    "dicaEstudo": "Observe linhas de contato, a direção do olhar e como a luz separa o mapa do ambiente."
+  },
+  {
+    "id": "ref-astronomo",
+    "titulo": "Astrônomo observando o céu",
+    "imagem": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "iluminacao",
+    "categoria": "iluminacao",
+    "tags": ["astronomo", "astronomer", "astronomia", "telescopio", "ceu"],
+    "dicaEstudo": "Use a silhueta contra o céu e separe valores altos e baixos antes dos detalhes do telescópio."
+  },
+  {
+    "id": "ref-ferreira",
+    "titulo": "Ferreira em oficina artesanal",
+    "imagem": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "props",
+    "categoria": "props",
+    "tags": ["ferreira", "metal", "forja", "workshop", "martelo"],
+    "dicaEstudo": "Separe pessoa, ferramenta e superfície de trabalho em massas grandes para controlar a ação."
+  },
+  {
+    "id": "ref-botanico",
+    "titulo": "Botânico catalogando plantas",
+    "imagem": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "2d",
+    "categoria": "2d",
+    "tags": ["botanico", "plantas", "botany", "folhas", "catalogo"],
+    "dicaEstudo": "Estude folhas como formas simples e use os espaços negativos para organizar o agrupamento."
+  },
+  {
+    "id": "ref-mensageira",
+    "titulo": "Mensageira em movimento",
+    "imagem": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "anatomia",
+    "categoria": "anatomia",
+    "tags": ["mensageira", "mensageiro", "movimento", "carta", "pose"],
+    "dicaEstudo": "Trace uma linha de ação contínua e compare ombros, pelve e apoio dos pés."
+  },
+  {
+    "id": "ref-restaurador",
+    "titulo": "Restaurador preservando uma peça",
+    "imagem": "https://images.unsplash.com/photo-1561214115-f2f134cc4912?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "props",
+    "categoria": "props",
+    "tags": ["restaurador", "restorer", "conservador", "restauracao", "antiguidade", "oficina"],
+    "dicaEstudo": "Observe mãos, ferramentas e superfícies deterioradas em planos separados para reforçar o processo."
+  },
+  {
+    "id": "ref-guarda-chuva",
+    "titulo": "Guarda-chuva em ambiente urbano",
+    "imagem": "https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "props",
+    "categoria": "props",
+    "tags": ["guarda chuva", "umbrella", "objeto", "chuva", "tela"],
+    "dicaEstudo": "Modele o objeto como uma cúpula sobre um eixo central e teste a silhueta em duas vistas."
+  },
+  {
+    "id": "ref-bussola",
+    "titulo": "Bússola em close técnico",
+    "imagem": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "props",
+    "categoria": "props",
+    "tags": ["bussola", "compass", "navegacao", "objeto", "hard surface"],
+    "dicaEstudo": "Comece por círculos e eixos; depois construa caixa, ponteiro e materiais em camadas."
+  },
+  {
+    "id": "ref-radio-antigo",
+    "titulo": "Radio antigo com botões e grades",
+    "imagem": "https://images.unsplash.com/photo-1516222338250-863216ce01ea?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "props",
+    "categoria": "props",
+    "tags": ["radio antigo", "radio", "retro", "objeto", "hard surface"],
+    "dicaEstudo": "Divida o rádio em caixa, mostrador e partes pequenas; compare proporções antes de representar texturas."
+  },
+  {
+    "id": "ref-vaso-rachado",
+    "titulo": "Vaso rachado em ainda de formas",
+    "imagem": "https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "props",
+    "categoria": "props",
+    "tags": ["vaso rachado", "vaso", "ceramica", "racha", "objeto"],
+    "dicaEstudo": "Construa a boca, corpo e base como formas de revolução e use as rachaduras apenas depois."
+  },
+  {
+    "id": "ref-lanterna",
+    "titulo": "Lanterna em luz e sombra",
+    "imagem": "https://images.unsplash.com/photo-1509248961158-e54f6934749c?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "iluminacao",
+    "categoria": "iluminacao",
+    "tags": ["lanterna", "lantern", "luz", "objeto", "sombras"],
+    "dicaEstudo": "Estude o núcleo de luz, o meio-tom e a sombra projetada separadamente."
+  },
+  {
+    "id": "ref-maquina-costura",
+    "titulo": "Maquina de costura em detalhe",
+    "imagem": "https://images.unsplash.com/photo-1605301791448-9923d0ab5e4b?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "props",
+    "categoria": "props",
+    "tags": ["maquina de costura", "costura", "sewing machine", "objeto", "hard surface"],
+    "dicaEstudo": "Simplifique braços e rodas em formas grandes e reserve dentes, parafusos e costuras para o acabamento."
+  },
+  {
+    "id": "ref-mapeando-constelacoes",
+    "titulo": "Ação de mapear constelações",
+    "imagem": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "iluminacao",
+    "categoria": "iluminacao",
+    "tags": ["mapeando constelacoes", "constelações", "mapear", "ceu", "astronomia"],
+    "dicaEstudo": "Localize primeiro o olhar e o ponto de contato do braço com o mapa ou instrumento."
+  },
+  {
+    "id": "ref-consertando-maquina",
+    "titulo": "Consertando uma máquina complexa",
+    "imagem": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "props",
+    "categoria": "props",
+    "tags": ["consertando maquina", "conserto", "repair", "engenharia", "oficina"],
+    "dicaEstudo": "Divida a cena em mão, ferramenta e peça aberta para que a ação seja legível."
+  },
+  {
+    "id": "ref-cultivando-planta",
+    "titulo": "Cultivando uma planta",
+    "imagem": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "2d",
+    "categoria": "2d",
+    "tags": ["cultivando planta", "jardim", "gardening", "folhas", "cultivo"],
+    "dicaEstudo": "Construa a planta em grupos de formas e use a mão como referência de escala e ação."
+  },
+  {
+    "id": "ref-procurando-caminho",
+    "titulo": "Explorador procurando um caminho",
+    "imagem": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "arquitetura",
+    "categoria": "arquitetura",
+    "tags": ["procurando caminho", "explorador", "paisagem", "trilha", "direcao"],
+    "dicaEstudo": "Use linhas do terreno para conduzir o olhar até a figura e depois até o destino."
+  },
+  {
+    "id": "ref-preparando-pocao",
+    "titulo": "Preparando uma poção em laboratório",
+    "imagem": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "iluminacao",
+    "categoria": "iluminacao",
+    "tags": ["preparando pocao", "pocao", "potion", "alchemy", "laboratorio", "caldeirao"],
+    "dicaEstudo": "Separe frascos, vapor e mãos em valores claros e concentre o contraste no líquido ativo."
+  },
+  {
+    "id": "ref-observando-chuva",
+    "titulo": "Figura observando a chuva",
+    "imagem": "https://images.unsplash.com/photo-1519692933481-e162a57d6721?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "iluminacao",
+    "categoria": "iluminacao",
+    "tags": ["observando chuva", "chuva", "rain", "observando", "atmosfera"],
+    "dicaEstudo": "Agrupe gotas e reflexos em poucas famílias de direção para não perder a silhueta principal."
+  },
+  {
+    "id": "ref-nostalgia",
+    "titulo": "Cena nostálgica em luz suave",
+    "imagem": "https://images.unsplash.com/photo-1490730141103-6cac27aaab94?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "iluminacao",
+    "categoria": "iluminacao",
+    "tags": ["nostalgia", "nostalgic", "memoria", "luz suave", "lembranca"],
+    "dicaEstudo": "Reduza o contraste e use detalhes familiares no ponto focal para sugerir lembrança."
+  },
+  {
+    "id": "ref-curiosidade",
+    "titulo": "Expressão de curiosidade",
+    "imagem": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "anatomia",
+    "categoria": "anatomia",
+    "tags": ["curiosidade", "curious", "expressao", "olhar", "retrato"],
+    "dicaEstudo": "Concentre a expressão no eixo dos olhos e sobrancelhas antes de detalhar boca e nariz."
+  },
+  {
+    "id": "ref-euforia",
+    "titulo": "Celebração de euforia",
+    "imagem": "https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "anatomia",
+    "categoria": "anatomia",
+    "tags": ["euforia", "euphoric", "alegria", "celebracao", "happy"],
+    "dicaEstudo": "Alongue a linha de ação e use gestos amplos para transmitir energia antes dos detalhes faciais."
+  },
+  {
+    "id": "ref-melancolia",
+    "titulo": "Retrato em melancolia",
+    "imagem": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "anatomia",
+    "categoria": "anatomia",
+    "tags": ["melancolia", "melancholy", "tristeza", "retrato", "expressao"],
+    "dicaEstudo": "Use peso na postura e fechamento dos ombros para comunicar melancolia sem exagerar os traços."
+  },
+  {
+    "id": "ref-serenidade",
+    "titulo": "Retrato sereno em ambiente natural",
+    "imagem": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "iluminacao",
+    "categoria": "iluminacao",
+    "tags": ["serenidade", "serenity", "calma", "natureza", "equilibrio"],
+    "dicaEstudo": "Equilibre massa visual e espaços vazios e use uma pose axial com poucas tensões."
+  },
+  {
+    "id": "ref-apreensao",
+    "titulo": "Expressão de apreensão",
+    "imagem": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "anatomia",
+    "categoria": "anatomia",
+    "tags": ["apreensao", "apprehension", "medo", "ansiedade", "expressao"],
+    "dicaEstudo": "Mostre tensão em ombros e mãos e preserve uma direção clara no olhar."
+  },
+  {
+    "id": "ref-estacao-submersa",
+    "titulo": "Estação submersa em arquitetura",
+    "imagem": "https://images.unsplash.com/photo-1559825481-12a05cc00344?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "arquitetura",
+    "categoria": "arquitetura",
+    "tags": ["estacao submersa", "submersa", "submarine", "estrutura", "cenario"],
+    "dicaEstudo": "Construa cascas, janelas e pressão visual em profundidade com linhas de perspectiva claras."
+  },
+  {
+    "id": "ref-mercado-flutuante",
+    "titulo": "Mercado flutuante em perspectiva",
+    "imagem": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "arquitetura",
+    "categoria": "arquitetura",
+    "tags": ["mercado flutuante", "mercado", "barcos", "agua", "cenario"],
+    "dicaEstudo": "Organize embarcações em tamanhos progressivos e use o horizonte para estabelecer a escala."
+  },
+  {
+    "id": "ref-floresta-vidro",
+    "titulo": "Floresta de vidro fantástica",
+    "imagem": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "2d",
+    "categoria": "2d",
+    "tags": ["floresta de vidro", "floresta", "vidro", "transparencia", "cenario"],
+    "dicaEstudo": "Separe troncos transparentes pela diferença de borda, reflexo e fundo em vez de contorno completo."
+  },
+  {
+    "id": "ref-cidade-suspensa",
+    "titulo": "Cidade suspensa em várias alturas",
+    "imagem": "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "arquitetura",
+    "categoria": "arquitetura",
+    "tags": ["cidade suspensa", "cidade", "arquitetura", "suspensa", "cenario"],
+    "dicaEstudo": "Construa volumes principais e sistemas de suporte antes de adicionar casas e pontes menores."
+  },
+  {
+    "id": "ref-observatorio-abandonado",
+    "titulo": "Observatório abandonado",
+    "imagem": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "arquitetura",
+    "categoria": "arquitetura",
+    "tags": ["observatorio abandonado", "observatorio", "abandonado", "astronomia", "cenario"],
+    "dicaEstudo": "Use deterioração em escala, como telhados, vegetação e portas, para contar o abandono."
+  },
+  {
+    "id": "ref-deserto-eletrico",
+    "titulo": "Deserto elétrico em paisagem",
+    "imagem": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1400&q=85",
+    "autor": "ArtRef Studio",
+    "disciplina": "iluminacao",
+    "categoria": "iluminacao",
+    "tags": ["deserto eletrico", "deserto", "eletrico", "dunas", "cenario", "luz"],
+    "dicaEstudo": "Distribua pontos elétricos em ritmos claros e use o horizonte para controlar a perspectiva das dunas."
+  }
+]
