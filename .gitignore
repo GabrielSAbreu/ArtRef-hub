@@ -10,3 +10,6 @@ dist-ssr/
 .env.*
 !.env.example
 *.local
+
+#Arquivos de orientação IA
+agents.md
